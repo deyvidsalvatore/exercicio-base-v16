@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
+    "start": "concurrently \"ng serve --host 0.0.0.0\" \"npm run runner\"",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
@@ -30,6 +30,7 @@
     "@angular/compiler-cli": "^16.2.0",
     "@types/jasmine": "~4.3.0",
     "@types/jest": "^30.0.0",
+    "concurrently": "^8.2.2",
     "jasmine-core": "~4.6.0",
     "jest": "^29.7.0",
     "karma-coverage": "~2.2.0",
