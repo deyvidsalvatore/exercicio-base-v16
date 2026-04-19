@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "runner": "node ./runner/runner.js"
+    "runner": "node .runner/runner.js"
   },
   "private": true,
   "dependencies": {
