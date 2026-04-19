@@ -17,7 +17,7 @@ describe('AppComponent', () => {
   it(`should have as title 'exercicio-base-v16'`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('exercicio-base-v16');
+    expect(app.title).toEqual('exercicio-base-v16-2');
   });
 
   it('should render title', () => {
